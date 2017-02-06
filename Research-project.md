@@ -1,0 +1,2 @@
+## Ideas of redundacies
+TODO
