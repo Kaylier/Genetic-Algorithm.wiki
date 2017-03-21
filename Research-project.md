@@ -1,4 +1,4 @@
-The representation of individuals in the memory influence the speed and the convergence of the algorithm. In this project we consider a binary representation and analyse the impact of adding different kind of redundancies.
+The representation of individuals in the memory influences the speed and the convergence of the algorithm. In nature, various genes are encoded differently. We can find useless genes, repeated sequences, etc. In this project we consider a binary representation and analyse the impact of adding different kind of redundancies.
 
 ## Study context
 ### Problem
