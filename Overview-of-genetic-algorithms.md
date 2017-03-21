@@ -6,7 +6,7 @@ We consider an optimization problem for which the objective function is fast to 
 A population is a set of individuals.
 A step of the algorithm consist of generating a new population based on the previous one after the following steps : 
 - Best individuals among the population are selected. The others are deleted
-- The population is extended to it's initial size by adding new individuals resulting from a crossover of two individuals. These individuals are randomly choosen in the population.
+- The population is extended to it's initial size by adding new individuals resulting from a crossover of two individuals. These individuals are randomly choosen in the initial population.
 - Every individual in the population are randomly modified
 
 We distinguish here the three steps : the **selection**, the **crossover** and the **mutation**.
@@ -29,12 +29,15 @@ Several strategies exists :
 - The population has a fixed size during the whole algorithm
 - The population has a varying size. The user defines the size to aim in each steps.
 - The size is randomly determined
+Here, the population will have a fixed size.
 
 ## Selection
-TODO
+The elitism selection consist of keeping best individuals from a generation to an other.
 
 ## Crossover
-TODO
+The crossover is made between two individuals from the initial population. Best individual are likely to be selected as a parent.
+
+A common crossover consists of cutting individuals at a random point, and concatene the first part of the first individual with the second part of the second individual. It is also possible to cut at two, three or more points.
 
 ## Mutation
 TODO
